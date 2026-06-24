@@ -13,7 +13,7 @@
 
 A modern, high-performance, and data-driven SaaS dashboard designed for physiotherapy clinics and personal training studios. **KinetoPanel** empowers clinic administrators and trainers to manage patient onboarding, track rehabilitation video completion rates, schedule sessions, and monitor monthly financial growth—all in one unified interface.
 
-**[Live Demo Link]
+**[Live Demo Link] https://kineto-panel.vercel.app/
 
 ---
 
